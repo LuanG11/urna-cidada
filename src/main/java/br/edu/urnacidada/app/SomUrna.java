@@ -5,7 +5,7 @@ import javax.sound.sampled.AudioSystem;
 import javax.sound.sampled.Clip;
 import java.net.URL;
 
-/** Reproduz o som de confirmação sem interromper a interface Swing. */
+
 public final class SomUrna {
     private SomUrna() { }
 
@@ -22,7 +22,7 @@ public final class SomUrna {
                 clip.start();
             }
         } catch (Exception ex) {
-            // O voto já foi salvo; o beep é apenas um recurso de acessibilidade.
+           
             java.awt.Toolkit.getDefaultToolkit().beep();
         }
     }
