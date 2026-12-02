@@ -5,7 +5,7 @@ public class Prefeito extends Candidato {
         super(numero, nome, sigla, partido, imagemPath);
     }
 
-    /** Construtor curto mantido para facilitar testes e exemplos. */
+   
     public Prefeito(int numero, String nome, String partido) {
         this(numero, nome, "", partido, "");
     }
