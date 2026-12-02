@@ -13,7 +13,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/** Usa a variável GOOGLE_APPLICATION_CREDENTIALS para localizar a chave JSON. */
+
 public class RepositorioFirebase implements RepositorioVotos {
     private final Firestore firestore;
 
@@ -41,7 +41,7 @@ public class RepositorioFirebase implements RepositorioVotos {
     public List<Voto> listarPorData(LocalDate data) {
         List<Voto> votos = new ArrayList<>();
         try {
-            // Lê também registros antigos, criados antes do campo "data" existir.
+           
             var documentos = firestore.collection("votos").get().get().getDocuments();
             for (var documento : documentos) {
                 String cargo = documento.getString("cargo");
