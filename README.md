@@ -13,6 +13,16 @@ O sistema possui interface gráfica Swing, teclado numérico, voto válido, voto
 
 O projeto também possui classes separadas para modelos, regras de votação, persistência e interface, aplicando conceitos de Programação Orientada a Objetos.
 
+## Componentes da Equipe
+
+Danielle de Jesus Leandro
+
+João Pedro Vidal Massaranduba
+
+Jorge Luís da Silva Brito
+
+Luan Macedo Santos
+
 ## Tecnologias
 
 - Java 17 ou superior.
