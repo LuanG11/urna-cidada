@@ -1,6 +1,6 @@
 package br.edu.urnacidada.modelo;
 
-/** Abstração comum aos candidatos da simulação. */
+
 public abstract class Candidato {
     private final int numero;
     private final String nome;
